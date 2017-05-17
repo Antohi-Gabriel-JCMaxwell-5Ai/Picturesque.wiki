@@ -6,3 +6,7 @@
 * Keep in touch with the wold of photography
 * Share own work with others 
 
+# Internal Specs
+
+* Atom for coding
+* Xampp for database management
