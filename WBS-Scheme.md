@@ -1,1 +1,1 @@
-![](https://github.com/Antohi-Gabriel-JCMaxwell-5Ai/Picturesque/blob/master/Wbs.png)
+![](https://github.com/Antohi-Gabriel-JCMaxwell-5Ai/Picturesque/blob/master/wb1.JPG)![](https://github.com/Antohi-Gabriel-JCMaxwell-5Ai/Picturesque/blob/master/wb2.JPG)
